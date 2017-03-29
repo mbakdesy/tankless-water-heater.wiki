@@ -38,3 +38,4 @@ prices were much cheaper than the market price is often tempting. Moreover, adde
 Shopping online does offer convenience and time efficiency. Carefully before buying, suspected to be vigilant, so that your transaction to be safe and enjoyable🙂
 
 A few tips on safe online shopping, may be shared and hopefully useful 🙂
+http://vivamagz.com/best-tankless-water-heaters/
