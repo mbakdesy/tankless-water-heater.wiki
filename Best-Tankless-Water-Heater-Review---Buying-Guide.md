@@ -17,7 +17,8 @@ risks of online shopping is to lose all the money in the transfer, if it is not 
 5. Polar MET (COD)
 For large transaction value, try to meet with the seller. If this is hard to do, then ask when the goods are sent and request delivery receipt number.
 
-Please share, may be useful 🙂
+
+Read also: [Best Laptops for College Students](https://github.com/mbakdesy/Best-Laptops-For-College-Students-Under-1000)
 
 YOU ARE WORTH suspicions!
 
