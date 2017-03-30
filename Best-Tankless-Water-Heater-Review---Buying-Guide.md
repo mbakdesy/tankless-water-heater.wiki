@@ -14,9 +14,11 @@ For gas water heaters, required hose pipes for gas supply to the water heater. T
 Solar water heater can be the most appropriate choice in terms of energy use, because once installed the water heater this type with almost no maintenance and operational costs are not out any more because given enough energy from the sun alone.
 AirPilihlah storage capacity of heating hot water storage capacity type that is most appropriate for you to use, here are a few types of storage capacity:
  
-Storage Water Heater (water heater that uses a storage tank) 
-This type, using storage tanks, and the type of water heater that is most favored by the public. Because using the tank as a storage place, then you should consider the water needs to be used according to the number of users. The more the water needs then you should choose a larger heater tank. This type has the advantage that the hot water will be available at all times because the water in the tank will be always maintained in hot conditions. Storage-type water heater is synonymous with solar water heating and can be found in several listrik.B energy water heater. Tankless Water Heater (water heater that does not use the storage tank). 
-This type of water heater does not have a water collection tank, but immediately warmed through instant heating unit that existed at the time the tool is used by you. By using this type, to get hot enough then the power in the house must be very large, because the water heater tankless water heater should be able to produce hot water in an instant. The advantages of this type is its small and relatively easy installation. Disadvantages of this type of water heater is about the availability of hot water for you can not always be provided, especially if you want to use the hot water continuously in large quantities. This type can be found in the water heater and the electric power gas.
+1)Storage Water Heater (water heater that uses a storage tank) 
+This type, using storage tanks, and the type of water heater that is most favored by the public. Because using the tank as a storage place, then you should consider the water needs to be used according to the number of users. The more the water needs then you should choose a larger heater tank. This type has the advantage that the hot water will be available at all times because the water in the tank will be always maintained in hot conditions. Storage-type water heater is synonymous with solar water heating and can be found in several listrik.B energy water heater. 
+
+2) Tankless Water Heater (water heater that does not use the storage tank). 
+This type of water heater does not have a water collection tank, but immediately warmed through instant heating unit that existed at the time the tool is used by you. By using this type, to get hot enough then the power in the house must be very large, because the water heater without tank should be able to produce hot water in an instant. The advantages of this type is its small and relatively easy installation. Disadvantages of this type of water heater is about the availability of hot water for you can not always be provided, especially if you want to use the hot water continuously in large quantities. This type can be found in the water heater and the electric power gas.
 
 3. Energy Operating Costs
 A. Choose a water heater most minimal operational cost or even free operational costs of solar water heaters.
@@ -25,4 +27,5 @@ Likewise, the electric heating gas, there are operational costs to be incurred b
 
 4. Paybacks. Consider also a comparison between the purchase price to the total cost of care and benefits that you can get from a water heater. Thus, the advantage that you can get multiple. An illustrative example of the total cost for the first 5 years period:
 
+Learn more about Best Tankless Water heater on :
 http://vivamagz.com/best-tankless-water-heaters/
