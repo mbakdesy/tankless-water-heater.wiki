@@ -4,6 +4,8 @@ TIPS FOR CHOOSING THE BEST TANKLESS WATER HEATER
  
 Perhaps many of you are wondering when it will choose water heaters for household needs, "water heater such as what should I buy?", "What the heck Advantage or benefit will I get from using these tools?". As you know   water heater  has become an essential requirement in the home community, along with the lifestyle of these make family members a shower in the evening after work or for the needs of family members of children and the elderly, the presence of water heater already a staple of everyday unavoidable. Undeniably it is with a water heater technology development even easier for you to get hot water for various household needs. 
 Also you need to know before deciding to buy a water heater there are several criteria that must be taken into consideration, because each type of water heater has advantages and disadvantages, of course, only you alone can decide to use which type. Considerations The most common usually ranges include product quality, the type and amount of energy used, the capacity needs of the desired volume of hot water, after-sales service and price that suits your financial condition.
+
+Read also: [Best Laptops for College Students](https://github.com/mbakdesy/Best-Laptops-For-College-Students-Under-1000)
  
 Before deciding to install or buy a water heater for your household needs, there are some tips that you can use as consideration:
 1. Energy use
